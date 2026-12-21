@@ -186,10 +186,12 @@ const Footer = () => {
             <p className="text-lg text-center mt-4 text-gray-500 font-light">
                 Developed and Maintained by{" "}
                 <a
-                    href="https://etideas.com"
+                    href="https://leotechlabs.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="font-light text-gray-500"
                 >
-                    ET Ideas
+                    Leo Tech Labs
                 </a>
             </p>
         </footer>
